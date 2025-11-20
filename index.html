@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SENEGEL Excellence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'senegal-green': '#00853F',
+              'senegal-yellow': '#FDEF42',
+              'senegal-red': '#E31B23',
+              'primary': '#005A2B', // Darker green for primary actions
+              'secondary': '#FDBB2F', // A warmer, more accessible yellow
+              'background': '#F9F9F7', // Slightly warmer off-white
+              'text-main': '#1a1a1a',
+              'text-light': '#4a4a4a',
+              'accent': '#E31B23', // Red for emphasis
+            },
+            fontFamily: {
+              sans: ['Poppins', 'sans-serif'],
+              serif: ['Lora', 'serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      @keyframes fade-in {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      @keyframes fade-in-up {
+          from { opacity: 0; transform: translateY(20px); }
+          to { opacity: 1; transform: translateY(0); }
+      }
+      .animate-fade-in {
+        animation: fade-in 0.5s ease-out forwards;
+      }
+      .animate-fade-in-up {
+          animation: fade-in-up 0.6s ease-out forwards;
+      }
+
+      /* Styles for enhanced Cyclical Training Diagram */
+      @keyframes path-draw {
+          to { stroke-dashoffset: 0; }
+      }
+      .cycle-path {
+          stroke-dasharray: 1500;
+          stroke-dashoffset: 1500;
+      }
+      .cycle-path.active {
+          animation: path-draw 1.5s ease-out forwards;
+      }
+      body {
+        background-color: #F9F9F7; /* Matches the background color in tailwind config */
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "jspdf": "https://unpkg.com/jspdf@2.5.1/dist/jspdf.es.min.js",
+    "html2canvas": "https://esm.sh/html2canvas@1.4.1",
+    "fflate": "https://unpkg.com/fflate@0.8.2/esm/browser.js",
+    "@babel/runtime/": "https://esm.sh/@babel/runtime@7.24.8/"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
